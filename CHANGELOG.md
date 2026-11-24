@@ -3,6 +3,12 @@
 Each section is a version of the mod, the `version` in `mod.json`. The release workflow copies the
 section of a tagged version into the release notes.
 
+## 1.3.1
+
+- The mod no longer calls `rq.skill.install()`, `rq.chara.install()` and `rq.combat.install()`,
+  deprecated in loader 2.70.0: the first call that needs one of the game's patches places it, and
+  raises its error there when it cannot. No change in the game.
+
 ## 1.3.0
 
 - Spellblade Attack N and Magic Thrust N are forms of Melee Attack N (`rq.skill.form_of`), as the

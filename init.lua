@@ -51,16 +51,6 @@ local ATTACKS = {
 
 rq.log("Spellblade Knowledge: shop for chars 10/11/12/80; rewrite at rank>=3")
 
-if not rq.skill.install() then
-  error("spellblade-knowledge: rq.skill.install failed")
-end
-if not rq.chara.install() then
-  error("spellblade-knowledge: rq.chara.install failed")
-end
-if not rq.combat.install() then
-  error("spellblade-knowledge: rq.combat.install failed")
-end
-
 rq.skill.define({
   id = KNOW,
   kind = "knowledge",
