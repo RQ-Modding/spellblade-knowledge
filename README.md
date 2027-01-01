@@ -1,7 +1,8 @@
 # Spellblade Knowledge
 
 A knowledge skill for the magic swordswomen: **Elenoa Ran**, **Wichita Skate**, **Rizna Lanfbit**
-and **Kisara Copley** add magic to their weapon attacks.
+and **Kisara Copley** add magic to their weapon attacks. So does **Maris Amaryllis**, a healer with a
+spear, at a higher price.
 
 ## Showcase
 
@@ -20,8 +21,8 @@ When you have both Spellblade and Spear Knowledge
 
 ## What it changes
 
-**Spellblade Knowledge** is in their skill shops only: 3 skill points, level `10 + rank × 5` (the
-same gate as Fighter Spear Knowledge).
+**Spellblade Knowledge** is in their skill shops only: 3 skill points a rank, 5 for Maris, at level
+`10 + rank × 5` (the same gate as Fighter Spear Knowledge).
 
 Every effect needs one of its weapons: a **sword**, a **dagger**, a **spear or naginata**, or a
 **glove**. Without one the knowledge gives nothing, as Spear Knowledge does without a spear.
@@ -55,6 +56,9 @@ The knowledge and the rewritten attacks are in the save. Change the weapon to on
 qualify before you remove the mod, so her attacks are Melee again.
 
 ## Works with
+
+[Maris QoL](https://github.com/RQ-Modding/maris-qol): the game does not let Maris put a spear back on
+once she took it off, and that mod does. It also gives her Spear Knowledge, for Magic Thrust.
 
 Potential Skill Pages: on Wichita the knowledge can be on page 2 of the shop. Kaoru Quincy QoL and
 other shop and damage mods load side by side.

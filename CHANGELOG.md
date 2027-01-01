@@ -3,6 +3,12 @@
 Each section is a version of the mod, the `version` in `mod.json`. The release workflow copies the
 section of a tagged version into the release notes.
 
+## 1.4.0
+
+- Maris Amaryllis can buy Spellblade Knowledge, for 5 skill points a rank. The others still pay 3.
+  She joins with a spear, and [Maris QoL](https://github.com/RQ-Modding/maris-qol) lets her put one
+  back on after she took it off.
+
 ## 1.3.1
 
 - The mod no longer calls `rq.skill.install()`, `rq.chara.install()` and `rq.combat.install()`,

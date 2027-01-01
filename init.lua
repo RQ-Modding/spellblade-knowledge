@@ -1,4 +1,4 @@
--- Spellblade Knowledge. Shop-only for Elenoa, Wichita, Rizna and Kisara.
+-- Spellblade Knowledge. Shop-only for Elenoa, Wichita, Rizna, Kisara and Maris.
 -- C registers the ids and calls Lua from recalc, the skill shop, physical
 -- damage (before defense), accuracy, and final-damage percent.
 -- The weapons it needs, by item kind (rq.ids.item_kind): Sword, Shortsword (daggers), Spear
@@ -7,8 +7,10 @@
 local SK, CH = rq.ids.skill, rq.ids.chara
 -- 960 to 970 are the engine's own numbers for this mod's skills, not the base game's.
 local KNOW = 960
+-- The points a rank costs each of them. Maris is a healer with a spear, not a magic swordswoman.
 local BUYERS = {
-  [CH.ELENOA_RAN] = true, [CH.WICHITA_SKATE] = true, [CH.RIZNA_LANFBIT] = true, [CH.KISARA_COPLEY] = true,
+  [CH.ELENOA_RAN] = 3, [CH.WICHITA_SKATE] = 3, [CH.RIZNA_LANFBIT] = 3, [CH.KISARA_COPLEY] = 3,
+  [CH.MARIS_AMARYLLIS] = 5,
 }
 local SPEAR = SK.SPEAR_KNOWLEDGE
 local KIND = rq.ids.item_kind
@@ -49,7 +51,7 @@ local ATTACKS = {
   { mod = "Attack x1.5 + Magic + 300", acc = -10, cap = 0 },
 }
 
-rq.log("Spellblade Knowledge: shop for chars 10/11/12/80; rewrite at rank>=3")
+rq.log("Spellblade Knowledge: shop for chars 10/11/12/80 and 34; rewrite at rank>=3")
 
 rq.skill.define({
   id = KNOW,
@@ -302,7 +304,7 @@ rq.chara.on_offer(function(ctx)
   if not BUYERS[ctx.no] then
     return nil
   end
-  return { skill = KNOW, cost = 3, level = 10 + rank * 5 }
+  return { skill = KNOW, cost = BUYERS[ctx.no], level = 10 + rank * 5 }
 end)
 
 rq.combat.on_physical(function(ctx)
